@@ -4,7 +4,7 @@ cask "desco" do
 
   url "https://github.com/petrmuselik/pmworks/releases/download/v#{version}/Desco-#{version}.dmg"
   name "Desco"
-  desc "Menu-bar manager that names and labels macOS desktops (Spaces)"
+  desc "Menu-bar manager that names and labels your desktops (Spaces)"
   homepage "https://petrmuselik.github.io/pmworks/"
 
   livecheck do
