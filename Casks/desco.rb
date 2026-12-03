@@ -2,8 +2,7 @@ cask "desco" do
   version "1.0.2"
   sha256 "e098dccd1694dc98db93597556610e0670f6c3e476dc1a01d64d2b9e52471f02"
 
-  url "https://github.com/petrmuselik/pmworks/releases/download/v#{version}/Desco-#{version}.dmg",
-      verified: "github.com/petrmuselik/pmworks/"
+  url "https://github.com/petrmuselik/pmworks/releases/download/v#{version}/Desco-#{version}.dmg"
   name "Desco"
   desc "Menu-bar manager that names and labels macOS desktops (Spaces)"
   homepage "https://petrmuselik.github.io/pmworks/"
